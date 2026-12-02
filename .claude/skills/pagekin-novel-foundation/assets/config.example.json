@@ -1,0 +1,19 @@
+{
+  "bookTitle": "示例：灯塔守夜人",
+  "writingLanguage": "zh-CN",
+  "genre": "悬疑",
+  "subGenre": "海岛悬疑 / 民俗推理",
+  "targetAudience": "双性向",
+  "totalChapters": 40,
+  "wordsPerChapter": 2500,
+  "narrativePOV": "third_limited",
+  "plotStructure": "three_act",
+  "narrativeThreadDormantChapterThreshold": 3,
+  "coreOutline": "（150–400 字）写下：主角是谁、在哪里、想要什么、被什么挡住、失败会失去什么、为什么故事必须现在开始、这个设定如何持续产生事件。",
+  "protagonistProfile": "（1–3 段）性格、来历、核心目标、弱点与成长弧起点。",
+  "worldSetting": "（1–3 段）背景、时代、力量或制度规则；需要某章必现的内容另起一行写【第N章必现】具体要求。",
+  "goldenFinger": "（1–2 段）主角与众不同的优势或故事核心卖点：来源、机制、成长路径、限制与代价。",
+  "writingStyle": "（不少于 100 字）句子长短、用词偏好、叙述节奏、场景切换、描写密度、对话风格、情感基调、标志性手法。",
+  "globalGuidance": "关键进展必须有可核验的证据或代价。\n每章至少推进一条线索，并让一条旧线索变复杂。\n不写全知旁白，读者与视角人物同步获得信息。\n每次使用核心能力都要付出身体、关系或程序上的代价。",
+  "referenceWorks": "（可选）参考哪些作品的风格、设定或机制。"
+}
